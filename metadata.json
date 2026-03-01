@@ -1,0 +1,5 @@
+{
+  "name": "SAS Finance - UCAB Dakar",
+  "description": "Système d'Assistance au Suivi des Finances pour l'Amicale des étudiants de l'UCAB de Dakar. Gestion des membres, entrées, dépenses et journal d'audit.",
+  "requestFramePermissions": []
+}
